@@ -1,0 +1,31 @@
+ios:
+  platformName: iOS
+  platformVersion: "18.6.2"
+  deviceName: Merve
+  udid: 00008030-000919522EB8402E
+  automationName: XCUITest
+  bundleId: com.hubx.noteai
+  # For testing with the actual App Store app, we don't need the app path
+  # The app will be launched using bundleId if already installed
+  noReset: false
+  fullReset: false
+  newCommandTimeout: 300
+  autoAcceptAlerts: true
+  autoDismissAlerts: false
+  
+android:
+  platformName: Android
+  platformVersion: "13.0"
+  deviceName: Android Emulator
+  automationName: UiAutomator2
+  appPackage: com.hubx.noteai
+  appActivity: .MainActivity
+  app: /path/to/your/NoteAI.apk
+  noReset: false
+  fullReset: false
+  newCommandTimeout: 300
+
+appium_server:
+  host: localhost
+  port: 4723
+  timeout: 30
